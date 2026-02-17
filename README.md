@@ -396,4 +396,5 @@ Proprietary - AURA Platform Engineering Team
 
 ## Support
 
-For technical support, contact: support@aura-marketplace.com
+For technical support, contact: piyushrajsharma@gmail.com
+
