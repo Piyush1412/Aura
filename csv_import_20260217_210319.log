@@ -1,0 +1,4 @@
+2026-02-17 21:03:19,753 - INFO - package: mysql.connector.plugins
+2026-02-17 21:03:19,753 - INFO - plugin_name: caching_sha2_password
+2026-02-17 21:03:19,753 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-02-17 21:03:19,763 - ERROR - Failed to create connection pool: 1049 (42000): Unknown database 'aura_platform'
